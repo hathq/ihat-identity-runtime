@@ -4,7 +4,7 @@ Maintain account, service-account, device, session and revocation relationships 
 
 ## Before you start
 
-Use the current 0.1.0 contract. Synced passkeys authenticate a user but are not treated as device identity.
+Synced passkeys authenticate a user but are not treated as device identity.
 
 ## First steps
 

@@ -9,7 +9,7 @@ Maintain account, service-account, device, session and revocation relationships 
 
 ## Current scope
 
-Use the current 0.1.0 contract. Synced passkeys authenticate a user but are not treated as device identity.
+Synced passkeys authenticate a user but are not treated as device identity.
 
 This is an independently packaged Rust library. Cargo dependencies are resolved from crates.io; runtime authority, network and storage configuration remain caller-owned.
 

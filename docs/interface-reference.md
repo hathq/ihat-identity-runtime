@@ -88,11 +88,10 @@ They contain pairwise identity and public key references; global Account IDs,
 external subjects, private keys, and secrets are absent.
 
 The wire DTO, closed decoder, canonical payload, verifier API, and JSON schema
-belong to the independent `ihat-identity-assertion-contracts` 0.1.0 crate. This
-runtime uses its exact `0.1.0` package from the installer-owned
-`ecosystem-private` registry and re-exports its
-public contract. PA, Crowsi, and other consumers should depend on that contract
-package from the same registry rather than this runtime repository or a
+belong to the independent `ihat-identity-assertion-contracts` crate on
+crates.io. This runtime re-exports the public contract from the exact package
+version declared in `Cargo.toml`. PA, Crowsi, and other consumers should depend
+on that published contract package rather than this runtime repository or a
 source-tree path.
 
 Canonical bytes begin with `IHAT-DEVICE-IDENTITY-ASSERTION-V1\n`; the shared
