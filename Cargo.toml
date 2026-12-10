@@ -16,7 +16,7 @@ publish = ["crates-io"]
 path = "src/lib.rs"
 
 [dependencies]
-getrandom = "=0.4.3"
+getrandom = "=0.4.4"
 ihat-identity-assertion-contracts = { version = "=0.10.3" }
 libc = "=0.2.191"
 serde = { version = "=1.0.230", features = ["derive"] }
